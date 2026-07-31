@@ -195,3 +195,7 @@ fusermount3 -uz /tmp/wd-mount
 **`Input/output error` on a specific entity** — The materializer failed (network error, unexpected API response, etc.). Check stderr output by running with `-f`. The entity directory will not be created, so retrying the access will attempt materialization again.
 
 **Nothing appears at the mountpoint** — FUSE daemonized and may have exited immediately. Run with `-f` to keep output in the terminal and see any startup errors.
+
+## License
+
+This software is released with the GPLv3 license. See `LICENSE` and `AUTHORS` files for more info.
